@@ -4,6 +4,9 @@ The purpose of the ACME Web Archives is to collect and preserve open educational
 ## OER Creator Opts-In and provides info about their Web Based OER
 The ACME cordinators will share info about the ACME web archives with OER creators. OER creators can opt in via a [Google Form] (https://forms.gle/6pA5DTXSJEoSdjKU7)that collects basic info about the web-based OER to help with metadata collection and web crawling. 
 
+## ACME Coordinators check submission and provide savings information
+ACME cordniators will check the submission form and can add information about savings for GW students (to be used as the `savings:` line in the YAML)
+
 ## LAI Web Archives Program Crawls OER
 The LAI Web Archives Program will crawl the OER using web archive crawlers. Browser-based crawlers like Browsertrix-crawler typically yield the highest fidelity results. However, other tools such as those used with Archive-It may also be employed.
 
