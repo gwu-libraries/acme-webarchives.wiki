@@ -2,7 +2,7 @@
 The purpose of the ACME Web Archives is to collect and preserve open educational resources supported by the [Adapting Course Material for Equity Grant](https://library.gwu.edu/adapting-course-materials-for-equity-grant). The ACME Web archives is further supported by [Web Archives Program](https://library.gwu.edu/web-archives-program) of GW Libraries and Academic Innovation (LAI).
 
 ## OER Creator Opts-In and provides info about their Web Based OER
-The ACME cordinators will share info about the ACME web archives with OER creators. OER creators can opt in via a [Google Form] (https://forms.gle/6pA5DTXSJEoSdjKU7)that collects basic info about the web-based OER to help with metadata collection and web crawling. 
+The ACME cordinators will share info about the ACME web archives with OER creators. OER creators can opt in via a [Google Form](https://forms.gle/6pA5DTXSJEoSdjKU7) that collects basic info about the web-based OER to help with metadata collection and web crawling. 
 
 ## ACME Coordinators check submission and provide savings information
 ACME cordniators will check the submission form and can add information about savings for GW students (to be used as the `savings:` line in the YAML)
